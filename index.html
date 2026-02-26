@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erito - Innover pour l'avenir</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="Logo_Erito.png" alt="Erito Logo" class="fit-picture" height="45%" width="15%">
+            </div>
+            
+            <nav class="hidden md:flex space-x-8 font-medium text-gray-700">
+                <a href="#" class="hover:text-blue-600">PRODUITS</a>
+                <a href="#" class="hover:text-blue-600">SERVICES</a>
+                <a href="#" class="hover:text-blue-600">SOLUTIONS</a>
+                <a href="#" class="hover:text-blue-600">BLOG</a>
+            </nav>
+
+            <a href="#contact" class="bg-[#2D4263] text-white px-6 py-2 rounded-md hover:bg-blue-900 transition">CONTACT</a>
+        </div>
+    </header>
+
+    <section class="relative bg-[#1a2a44] text-white py-24 px-6 overflow-hidden">
+        <div class="absolute inset-0 opacity-30 pointer-events-none">
+            <img src="https://www.transparenttextures.com/patterns/carbon-fibre.png" class="w-full h-full object-cover" alt="network-bg">
+        </div>
+        
+        <div class="container mx-auto relative z-10">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 max-w-2xl leading-tight">
+                Innover pour l'avenir <br> de la technologie
+            </h1>
+            <p class="text-lg text-gray-300 mb-8 max-w-xl">
+                Découvrez une gamme de solutions technologiques avancées conçues pour répondre à vos défis les plus complexes.
+            </p>
+            <button class="border-2 border-white/50 bg-white/10 px-8 py-3 rounded-md hover:bg-white hover:text-blue-900 transition font-semibold">
+                Explorer nos produits
+            </button>
+        </div>
+    </section>
+
+    <main class="container mx-auto px-6 py-16 grid grid-cols-1 lg:grid-cols-3 gap-12">
+        
+        <div class="lg:col-span-2">
+            <div class="flex justify-between items-center mb-8">
+                <h2 class="text-2xl font-bold text-gray-800">Derniers articles</h2>
+                <div class="flex space-x-2">
+                    <button class="p-2 border rounded-full hover:bg-gray-200"><i class="fas fa-chevron-left"></i></button>
+                    <button class="p-2 border rounded-full hover:bg-gray-200"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=400" class="rounded-lg mb-4 w-full h-40 object-cover shadow-md" alt="Tech">
+                    <h3 class="font-bold mb-2">Innover pour l'avenir technologique</h3>
+                    <p class="text-sm text-gray-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+                </div>
+                <div>
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=400" class="rounded-lg mb-4 w-full h-40 object-cover shadow-md" alt="Data">
+                    <h3 class="font-bold mb-2">L'impact de l'IA sur l'industrie</h3>
+                    <p class="text-sm text-gray-600">Solutions intelligentes pour un monde en mouvement...</p>
+                </div>
+                <div>
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=400" class="rounded-lg mb-4 w-full h-40 object-cover shadow-md" alt="Work">
+                    <h3 class="font-bold mb-2">Collaboration et efficacité</h3>
+                    <p class="text-sm text-gray-600">Comment optimiser vos flux de travail digitaux...</p>
+                </div>
+            </div>
+        </div>
+
+        <aside id="contact" class="bg-white p-8 rounded-xl shadow-xl border border-gray-100">
+            <h2 class="text-2xl font-bold mb-6 text-gray-800">Nous contacter</h2>
+            <form class="space-y-4">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">Nom</label>
+                    <input type="text" placeholder="Votre nom" class="w-full mt-1 p-3 border rounded-md focus:ring-2 focus:ring-blue-500 outline-none">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">Email *</label>
+                    <input type="email" placeholder="email@exemple.com" class="w-full mt-1 p-3 border rounded-md focus:ring-2 focus:ring-blue-500 outline-none" required>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">Message</label>
+                    <textarea rows="4" placeholder="Votre message..." class="w-full mt-1 p-3 border rounded-md focus:ring-2 focus:ring-blue-500 outline-none"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-[#2D4263] text-white py-3 rounded-md font-bold hover:bg-blue-900 transition">ENVOYER</button>
+            </form>
+        </aside>
+
+    </main>
+
+</body>
+</html>
